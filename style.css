@@ -7,6 +7,7 @@ body {
     color: #333;
 }
 
+/* Header y Footer */
 header, footer {
     background-color: #222;
     color: white;
@@ -36,5 +37,20 @@ article {
 
 article img {
     border-radius: 10px;
+}
+
+/* Estilos finales */
+article h2 {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+article p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+footer p {
+    font-size: 12px;
 }
 
